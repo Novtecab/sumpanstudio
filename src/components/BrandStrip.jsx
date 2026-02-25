@@ -1,7 +1,7 @@
 import React from 'react';
 
 const BrandStrip = () => {
-    const brands = ['GUCCI', 'ZARA', 'VOGUE', 'SONY', 'ZALORA'];
+    const brands = ['ERICSSON', 'NOVTEC', 'LYCKLIG', 'TELENOR', 'SUMPAN STUDIO', 'ATZ'];
 
     return (
         <div className="absolute bottom-0 left-0 w-full py-6 z-30 bg-gradient-to-t from-black/20 to-transparent">
